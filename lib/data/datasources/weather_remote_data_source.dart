@@ -30,7 +30,7 @@ class WeatherRemoteDataSource {
     return WeatherModel.fromJson(response.data);
   }
 
-  /// ✅ FREE 5-day / 3-hour forecast
+  /// FREE 5-day / 3-hour forecast
   Future<List<WeatherModel>> getForecastByCity(String city) async {
     final response = await _dio.get(
       '${AppConstants.baseUrl}forecast',

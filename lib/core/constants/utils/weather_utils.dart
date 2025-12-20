@@ -41,17 +41,17 @@ class WeatherUtils {
   static String getWeatherIcon(String condition) {
     switch (condition.toLowerCase()) {
       case 'clear':
-        return '☀️';
+        return '';
       case 'clouds':
-        return '☁️';
+        return '';
       case 'rain':
-        return '🌧️';
+        return '';
       case 'drizzle':
-        return '🌦️';
+        return '';
       case 'thunderstorm':
-        return '⛈️';
+        return '';
       case 'snow':
-        return '❄️';
+        return '';
       case 'mist':
       case 'smoke':
       case 'haze':
@@ -61,9 +61,9 @@ class WeatherUtils {
       case 'ash':
       case 'squall':
       case 'tornado':
-        return '🌫️';
+        return '';
       default:
-        return '🌤️';
+        return '';
     }
   }
 

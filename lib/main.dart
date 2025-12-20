@@ -61,7 +61,7 @@ class MyApp extends StatelessWidget {
               brightness: Brightness.dark,
               colorSchemeSeed: Colors.blue,
             ),
-            home: const HomeScreen(), // ✅ NORMAL HOME
+            home: const HomeScreen(), //  NORMAL HOME
             routes: {
               '/search': (_) => const SearchScreen(),
               '/favorites': (_) => const FavoritesScreen(),

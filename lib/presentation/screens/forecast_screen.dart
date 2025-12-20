@@ -180,7 +180,7 @@ class _ForecastScreenState extends State<ForecastScreen> {
         margin: const EdgeInsets.only(bottom: 14),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         decoration: BoxDecoration(
-          color: const Color(0xFFEAF6F8), // 🔥 better contrast
+          color: const Color(0xFFEAF6F8), // better contrast
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
             color: Colors.black.withOpacity(0.05),

@@ -33,7 +33,7 @@ class WeatherModel {
     );
   }
 
-  /// ✅ Used when saving to Hive
+  /// Used when saving to Hive
   Map<String, dynamic> toJson() {
     return {
       'name': name,
